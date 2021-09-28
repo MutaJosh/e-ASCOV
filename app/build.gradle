@@ -68,3 +68,7 @@ dependencies {
     implementation 'com.github.dimagi:rd-toolkit:0.9.3'
 
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
